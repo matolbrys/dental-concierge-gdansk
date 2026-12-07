@@ -118,7 +118,10 @@ LANGS.forEach(function (lang) {
       "mainEntityOfPage": SITE + p, "url": SITE + p,
       "author": { "@type": "Organization", "name": "Nacre", "url": SITE + "/" },
       "publisher": { "@type": "Organization", "@id": SITE + "/#org", "name": "Nacre", "url": SITE + "/" } };
-    var graph = [post];
+    var graph = [post, { "@type": "BreadcrumbList", "@id": SITE + p + "#breadcrumb", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Nacre", "item": SITE + TXT.paths.home[lang] },
+      { "@type": "ListItem", "position": 2, "name": u.articles, "item": SITE + TXT.paths.blog[lang] },
+      { "@type": "ListItem", "position": 3, "name": c.title, "item": SITE + p }] }];
     if (c.faq && c.faq.length) graph.push({ "@type": "FAQPage", "@id": SITE + p + "#faq", "inLanguage": TXT.htmlLang[lang],
       "mainEntity": c.faq.map(function (f) { return { "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } }; }) });
     var ld = { "@context": "https://schema.org", "@graph": graph };
@@ -181,6 +184,20 @@ LANGS.forEach(function (lang) {
 
 // Sitemap
 var today = TRANSLATED_ON;
+// llms.txt: a plain summary of the site for AI assistants (https://llmstxt.org)
+(function () {
+  var L = ["# Nacre", "",
+    "> Nacre is a dental concierge in Gdańsk, Poland, for clients from Norway, Sweden, Denmark and Finland. Nacre is not a dental clinic and does not provide medical treatment: it helps clients choose a licensed partner clinic and coordinates travel, hotel, transport and a personal coordinator. The clinic sets the treatment price and makes every medical decision; Nacre's concierge fee is shown separately.", "",
+    "Contact: " + EMAIL, "",
+    "## Main pages", ""];
+  LANGS.forEach(function (l) { L.push("- [" + TXT.langName[l] + " homepage](" + SITE + TXT.paths.home[l] + ")"); });
+  LANGS.forEach(function (l) {
+    L.push("", "## Articles (" + TXT.langName[l] + ")", "");
+    sorted.forEach(function (a) { L.push("- [" + a[l].title + "](" + SITE + postPath(a, l) + "): " + a[l].desc); });
+  });
+  write("llms.txt", L.join("\n") + "\n");
+})();
+
 function group(paths, lastmod) {
   return LANGS.map(function (l) {
     return "  <url>\n    <loc>" + SITE + paths[l] + "</loc>\n    <lastmod>" + (typeof lastmod === "function" ? lastmod(l) : lastmod) + "</lastmod>" +
