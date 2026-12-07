@@ -40,7 +40,7 @@ module.exports = {
 <tr><td>Finland</td><td>About 3,000 EUR (implant about 2,300 EUR plus crown)</td><td>Very limited (Kela)</td></tr>
 <tr><td>Sweden</td><td>Reference price about 19,000 SEK</td><td>Yes, the high-cost protection can cover a large part</td></tr>
 </tbody></table></div>
-<p>Exchange rates: Narodowy Bank Polski, 20 November 2026.</p>
+<p>Exchange rates: <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>, 20 November 2026.</p>
 <h2>What is included</h2>
 <p>The prices above usually include the implant, the surgery, the abutment and the final crown. Scans, temporary teeth, a bone graft or a sinus lift are often charged separately. A clear quote lists each of these, so you can compare offers line by line.</p>
 <h2>What is not included</h2>
@@ -74,7 +74,7 @@ module.exports = {
 <h2>Så påverkar högkostnadsskyddet</h2>
 <p>Är du under 67 år betalar du själv de första 3 000 kronorna under en tolvmånadersperiod, hälften av kostnaden mellan 3 000 och 15 000 kronor och 15 procent av det som överstiger 15 000 kronor, räknat på referenspriset. Om kliniken tar referenspris blir din kostnad för ett implantat därför ungefär 9 600 kronor. Är du 67 år eller äldre betalar du från 2026 cirka 10 procent av referenspriset. Det du betalar över referenspriset ersätts inte.</p>
 <h2>Vad kostar ett tandimplantat i Polen?</h2>
-<p>På kliniker i Gdańsk kostar ett implantat med distans och krona oftast 6 500 till 8 500 zł, cirka 16 000 till 21 500 kronor enligt Narodowy Bank Polskis kurs den 20 november 2026. Benuppbyggnad, provisoriska tänder och röntgen kan tillkomma.</p>
+<p>På kliniker i Gdańsk kostar ett implantat med distans och krona oftast 6 500 till 8 500 zł, cirka 16 000 till 21 500 kronor enligt <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20 november 2026. Benuppbyggnad, provisoriska tänder och röntgen kan tillkomma.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Sverige</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -107,7 +107,7 @@ module.exports = {
 <h2>Hva koster et tannimplantat i Norge?</h2>
 <p>Et implantat med krone koster som regel 20 000 til 40 000 kroner per tann, avhengig av klinikk og by. Voksne betaler selv. Helfo dekker bare i bestemte tilfeller, for eksempel etter visse sykdommer eller skader.</p>
 <h2>Hva koster et tannimplantat i Polen?</h2>
-<p>På klinikker i Gdańsk koster et implantat med distanse og krone oftest 6 500 til 8 500 zł, omtrent 15 500 til 20 500 kroner etter Narodowy Bank Polskis kurs 20. november 2026. Røntgen, midlertidige tenner og beinoppbygging kan komme i tillegg.</p>
+<p>På klinikker i Gdańsk koster et implantat med distanse og krone oftest 6 500 til 8 500 zł, omtrent 15 500 til 20 500 kroner etter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs 20. november 2026. Røntgen, midlertidige tenner og beinoppbygging kan komme i tillegg.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Norge</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -144,7 +144,7 @@ module.exports = {
 <h2>Hvad koster et tandimplantat i Danmark?</h2>
 <p>Et implantat med krone koster som regel 15 000 til 27 000 kr. Den offentlige sygesikring dækker ikke implantater, men en tandforsikring kan dække en del.</p>
 <h2>Hvad koster et tandimplantat i Polen?</h2>
-<p>På klinikker i Gdańsk koster et implantat med distance og krone oftest 6 500 til 8 500 zł, omkring 11 000 til 14 500 kr efter Narodowy Bank Polskis kurs den 20. november 2026. Scanninger, midlertidige tænder og knogleopbygning kan komme oveni.</p>
+<p>På klinikker i Gdańsk koster et implantat med distance og krone oftest 6 500 til 8 500 zł, omkring 11 000 til 14 500 kr efter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20. november 2026. Scanninger, midlertidige tænder og knogleopbygning kan komme oveni.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Danmark</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -181,7 +181,7 @@ module.exports = {
 <h2>Paljonko hammasimplantti maksaa Suomessa?</h2>
 <p>Implantin mediaanihinta on noin 2 300 euroa, ja kruunu maksaa usein noin 700 euroa lisää. Kokonaisuus on siis tavallisesti noin 3 000 euroa. Kela korvaa implanttihoitoa vain erityistapauksissa ja pienellä summalla.</p>
 <h2>Paljonko hammasimplantti maksaa Puolassa?</h2>
-<p>Gdańskin klinikoilla implantti jatkeineen ja kruunuineen maksaa yleensä 6 500–8 500 złotya, noin 1 450–1 900 euroa Narodowy Bank Polskin 20.11.2026 kurssilla. Kuvaukset, väliaikaiset hampaat ja luunsiirto voivat maksaa erikseen.</p>
+<p>Gdańskin klinikoilla implantti jatkeineen ja kruunuineen maksaa yleensä 6 500–8 500 złotya, noin 1 450–1 900 euroa <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>n 20.11.2026 kurssilla. Kuvaukset, väliaikaiset hampaat ja luunsiirto voivat maksaa erikseen.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Suomi</th><th>Puola (Gdańsk)</th></tr></thead>
 <tbody>

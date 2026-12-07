@@ -42,7 +42,7 @@ module.exports = {
 <tr><td>Sweden</td><td>About 100,000 to 150,000 SEK</td><td>Yes, the high-cost protection covers a large part</td></tr>
 <tr><td>Finland</td><td>Rarely published; four to six implants alone often cost 9,000 to 14,000 EUR before the bridge</td><td>Very limited (Kela)</td></tr>
 </tbody></table></div>
-<p>Exchange rates: Narodowy Bank Polski, 20 November 2026. Nordic prices vary widely between clinics, and published figures do not always say what they include.</p>
+<p>Exchange rates: <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>, 20 November 2026. Nordic prices vary widely between clinics, and published figures do not always say what they include.</p>
 <h2>What affects the price</h2>
 <p>The implant system, the number of implants, the material of the final bridge and whether you need extractions or bone grafting make the biggest difference. In Poland, a complete treatment with a final zirconia bridge from a premium implant system is usually at the top of the range. Always check whether a quote includes the final bridge or only the surgery and temporary teeth.</p>
 <h2>When does Poland pay off?</h2>
@@ -72,7 +72,7 @@ module.exports = {
 <h2>Pris i Sverige</h2>
 <p>En helkäke på implantat kostar ofta cirka 100 000 till 150 000 kronor före stöd. Det statliga högkostnadsskyddet täcker en stor del av kostnaden över 15 000 kronor räknat på referenspriset, så din egen kostnad kan bli betydligt lägre. Det du betalar över referenspriset ersätts inte.</p>
 <h2>Pris i Polen</h2>
-<p>En komplett behandling för en käke med slutlig bro kostar oftast cirka 30 000 till 65 000 zł, ungefär 75 000 till 163 000 kronor enligt Narodowy Bank Polskis kurs den 20 november 2026. Premiumsystem och en slutlig bro i zirkonia ligger i den övre delen av spannet.</p>
+<p>En komplett behandling för en käke med slutlig bro kostar oftast cirka 30 000 till 65 000 zł, ungefär 75 000 till 163 000 kronor enligt <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20 november 2026. Premiumsystem och en slutlig bro i zirkonia ligger i den övre delen av spannet.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Sverige</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -107,7 +107,7 @@ module.exports = {
 <h2>Pris i Norge</h2>
 <p>Prisene varierer mye mellom klinikker. Publiserte priser for én kjeve ligger fra rundt 65 000 til over 140 000 kroner, og det kommer ikke alltid fram hva som er inkludert. Helfo kan dekke en del i enkelte tilfeller.</p>
 <h2>Pris i Polen</h2>
-<p>En komplett behandling for én kjeve med endelig bro koster som regel omtrent 30 000 til 65 000 zł, rundt 72 000 til 157 000 kroner etter Narodowy Bank Polskis kurs 20. november 2026. Premiumsystemer og en endelig bro i zirkonia ligger øverst i spennet.</p>
+<p>En komplett behandling for én kjeve med endelig bro koster som regel omtrent 30 000 til 65 000 zł, rundt 72 000 til 157 000 kroner etter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs 20. november 2026. Premiumsystemer og en endelig bro i zirkonia ligger øverst i spennet.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Norge</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -142,7 +142,7 @@ module.exports = {
 <h2>Pris i Danmark</h2>
 <p>En helkæbe på implantater koster ofte omkring 100 000 til 180 000 kr. Den offentlige sygesikring dækker ikke implantater, men en tandforsikring kan dække en del.</p>
 <h2>Pris i Polen</h2>
-<p>En komplet behandling for én kæbe med endelig bro koster som regel omkring 30 000 til 65 000 zł, cirka 50 000 til 109 000 kr efter Narodowy Bank Polskis kurs den 20. november 2026. Premiumsystemer og en endelig bro i zirkonia ligger øverst i intervallet.</p>
+<p>En komplet behandling for én kæbe med endelig bro koster som regel omkring 30 000 til 65 000 zł, cirka 50 000 til 109 000 kr efter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20. november 2026. Premiumsystemer og en endelig bro i zirkonia ligger øverst i intervallet.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Danmark</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -177,7 +177,7 @@ module.exports = {
 <h2>Hinta Suomessa</h2>
 <p>Suomalaiset klinikat julkaisevat koko leuan hintoja harvoin. Yksittäisen implantin mediaanihinta on noin 2 300 euroa, joten jo neljä tai kuusi implanttia maksaa usein noin 9 000–14 000 euroa ennen siltaa. Kela korvaa implanttihoitoa vain erityistapauksissa.</p>
 <h2>Hinta Puolassa</h2>
-<p>Yhden leuan kokonaishoito lopullisine siltoineen maksaa yleensä noin 30 000–65 000 złotya, noin 6 700–14 600 euroa Narodowy Bank Polskin 20.11.2026 kurssilla. Premium-implanttijärjestelmät ja zirkoniasilta ovat haarukan yläpäässä.</p>
+<p>Yhden leuan kokonaishoito lopullisine siltoineen maksaa yleensä noin 30 000–65 000 złotya, noin 6 700–14 600 euroa <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>n 20.11.2026 kurssilla. Premium-implanttijärjestelmät ja zirkoniasilta ovat haarukan yläpäässä.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Suomi</th><th>Puola (Gdańsk)</th></tr></thead>
 <tbody>

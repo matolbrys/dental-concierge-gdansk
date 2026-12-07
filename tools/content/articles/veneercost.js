@@ -40,7 +40,7 @@ module.exports = {
 <tr><td>Denmark</td><td>About 3,500 to 8,000 DKK</td></tr>
 <tr><td>Finland</td><td>About 820 to 1,700 EUR</td></tr>
 </tbody></table></div>
-<p>Exchange rates: Narodowy Bank Polski, 20 November 2026. Composite veneers are cheaper everywhere, in Poland about 600 to 1,000 PLN per tooth.</p>
+<p>Exchange rates: <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>, 20 November 2026. Composite veneers are cheaper everywhere, in Poland about 600 to 1,000 PLN per tooth.</p>
 <h2>Porcelain or composite?</h2>
 <p>Porcelain keeps its colour and shine for many years and usually lasts ten years or more. Composite is built up directly on the tooth, costs less and can be repaired, but it stains and wears faster. Your dentist recommends a material after an examination.</p>
 <h2>When does Poland pay off?</h2>
@@ -68,7 +68,7 @@ module.exports = {
 <h2>Pris i Sverige</h2>
 <p>En skalfasad i porslin kostar ofta omkring 12 000 kronor per tand i Stockholm. Vissa kliniker i andra delar av landet börjar runt 5 000 kronor. Eftersom de flesta gör sex till tio fasader blir totalbeloppet snabbt stort.</p>
 <h2>Pris i Polen</h2>
-<p>I Gdańsk kostar en skalfasad i porslin oftast cirka 2 000 till 2 800 zł, ungefär 5 000 till 7 000 kronor enligt Narodowy Bank Polskis kurs den 20 november 2026. Kompositfasader kostar cirka 600 till 1 000 zł per tand.</p>
+<p>I Gdańsk kostar en skalfasad i porslin oftast cirka 2 000 till 2 800 zł, ungefär 5 000 till 7 000 kronor enligt <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20 november 2026. Kompositfasader kostar cirka 600 till 1 000 zł per tand.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Sverige</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -101,7 +101,7 @@ module.exports = {
 <h2>Pris i Norge</h2>
 <p>En porselensfasett koster som regel omtrent 5 000 til 8 500 kroner per tann, avhengig av klinikk og by. De fleste får seks til ti fasetter, så totalbeløpet blir fort høyt.</p>
 <h2>Pris i Polen</h2>
-<p>I Gdańsk koster en porselensfasett som regel omtrent 2 000 til 2 800 zł, rundt 4 800 til 6 750 kroner etter Narodowy Bank Polskis kurs 20. november 2026. Komposittfasetter koster omtrent 600 til 1 000 zł per tann.</p>
+<p>I Gdańsk koster en porselensfasett som regel omtrent 2 000 til 2 800 zł, rundt 4 800 til 6 750 kroner etter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs 20. november 2026. Komposittfasetter koster omtrent 600 til 1 000 zł per tann.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Norge</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -134,7 +134,7 @@ module.exports = {
 <h2>Pris i Danmark</h2>
 <p>En porcelænsfacade koster typisk omkring 3 500 til 8 000 kr pr. tand, og mange klinikker ligger over 6 000 kr. De fleste får seks til ti facader, så det samlede beløb bliver hurtigt stort.</p>
 <h2>Pris i Polen</h2>
-<p>I Gdańsk koster en porcelænsfacade som regel omkring 2 000 til 2 800 zł, cirka 3 350 til 4 700 kr efter Narodowy Bank Polskis kurs den 20. november 2026. Kompositfacader koster omkring 600 til 1 000 zł pr. tand.</p>
+<p>I Gdańsk koster en porcelænsfacade som regel omkring 2 000 til 2 800 zł, cirka 3 350 til 4 700 kr efter <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>s kurs den 20. november 2026. Kompositfacader koster omkring 600 til 1 000 zł pr. tand.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Danmark</th><th>Polen (Gdańsk)</th></tr></thead>
 <tbody>
@@ -167,7 +167,7 @@ module.exports = {
 <h2>Hinta Suomessa</h2>
 <p>Posliinilaminaatti maksaa Suomessa yleensä noin 820–1 700 euroa hammasta kohden klinikasta ja kaupungista riippuen. Useimmat tekevät kuudesta kymmeneen laminaattia, joten kokonaissumma kasvaa nopeasti.</p>
 <h2>Hinta Puolassa</h2>
-<p>Gdańskissa posliinilaminaatti maksaa yleensä noin 2 000–2 800 złotya, noin 450–630 euroa Narodowy Bank Polskin 20.11.2026 kurssilla. Yhdistelmämuovilaminaatit maksavat noin 600–1 000 złotya hammasta kohden.</p>
+<p>Gdańskissa posliinilaminaatti maksaa yleensä noin 2 000–2 800 złotya, noin 450–630 euroa <a href="https://www.nbp.pl/link/rates/table-a" rel="noopener">Narodowy Bank Polski</a>n 20.11.2026 kurssilla. Yhdistelmämuovilaminaatit maksavat noin 600–1 000 złotya hammasta kohden.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Suomi</th><th>Puola (Gdańsk)</th></tr></thead>
 <tbody>
